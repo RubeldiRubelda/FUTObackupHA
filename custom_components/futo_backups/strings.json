@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect FUTO Backups",
+        "description": "Create a cloud API token at backups.futo.cloud with Account and Backups set to Read. Connections and Billing Read are optional. Leave all write permissions disabled.",
+        "data": {
+          "api_token": "API token"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Replace API token",
+        "description": "Enter a new read-only token from the same FUTO account.",
+        "data": {
+          "api_token": "API token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid token, wrong account or insufficient/read-write permissions. Use Account and Backups Read only (optional Connections and Billing Read).",
+      "cannot_connect": "Could not retrieve FUTO Backups data. Retry later."
+    },
+    "abort": {
+      "already_configured": "This FUTO account is already configured.",
+      "reauth_successful": "API token updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Polling settings",
+        "data": {
+          "scan_interval": "Update interval (seconds, 60–3600)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "backup_count": {
+        "name": "Backups"
+      },
+      "size": {
+        "name": "Stored data"
+      },
+      "complete_count": {
+        "name": "Successful backups"
+      },
+      "warn_count": {
+        "name": "Backups with warnings"
+      },
+      "failed_count": {
+        "name": "Failed backups"
+      },
+      "cancelled_count": {
+        "name": "Cancelled backups"
+      },
+      "incomplete_count": {
+        "name": "Incomplete backups"
+      },
+      "never_run_count": {
+        "name": "Never run backups"
+      },
+      "unknown_count": {
+        "name": "Unknown backup status"
+      },
+      "overdue_count": {
+        "name": "Reported overdue backups"
+      },
+      "connection_count": {
+        "name": "Connections"
+      },
+      "status": {
+        "name": "Backup status",
+        "state": {
+          "complete": "Successful",
+          "warn": "Warning",
+          "failed": "Failed",
+          "cancelled": "Cancelled",
+          "incomplete": "Incomplete",
+          "never_run": "Never run",
+          "unknown": "Unknown"
+        }
+      },
+      "objects": {
+        "name": "Stored objects"
+      },
+      "last_start": {
+        "name": "Last backup started"
+      },
+      "last_finish": {
+        "name": "Last backup finished"
+      },
+      "last_success": {
+        "name": "Last successful backup"
+      },
+      "last_duration": {
+        "name": "Last backup duration"
+      },
+      "meter_updated": {
+        "name": "Storage measured at"
+      },
+      "overdue_since": {
+        "name": "Overdue since"
+      },
+      "connection_type": {
+        "name": "Connection type"
+      },
+      "last_seen": {
+        "name": "Last seen"
+      },
+      "billable_size": {
+        "name": "Billable storage"
+      },
+      "active_backups": {
+        "name": "Billable backups"
+      },
+      "billing_status": {
+        "name": "Billing status"
+      },
+      "billing_starts": {
+        "name": "Billing starts"
+      },
+      "period_end": {
+        "name": "Billing period ends"
+      },
+      "free_gb": {
+        "name": "Free storage allowance"
+      },
+      "estimate_minor": {
+        "name": "Billing estimate (minor currency units)"
+      }
+    },
+    "binary_sensor": {
+      "problem": {
+        "name": "Backup problem"
+      },
+      "overdue": {
+        "name": "Backup overdue"
+      },
+      "paused": {
+        "name": "Schedule paused"
+      },
+      "worm": {
+        "name": "Write-once protection"
+      },
+      "billing_started": {
+        "name": "Billing started"
+      },
+      "over_quota": {
+        "name": "Storage allowance exceeded"
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "FUTO Backups verbinden",
+        "description": "Erstelle auf backups.futo.cloud ein API-Token mit Account und Backups auf Read. Connections und Billing Read sind optional. Alle Schreibrechte deaktivieren.",
+        "data": {
+          "api_token": "API-Token"
+        }
+      },
+      "reauth_confirm": {
+        "title": "API-Token ersetzen",
+        "description": "Gib ein neues Nur-Lese-Token desselben FUTO-Kontos ein.",
+        "data": {
+          "api_token": "API-Token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ungültiges Token, falsches Konto oder falsche Berechtigungen. Account und Backups auf Read (optional Connections und Billing Read).",
+      "cannot_connect": "FUTO-Backup-Daten konnten nicht abgerufen werden."
+    },
+    "abort": {
+      "already_configured": "Dieses FUTO-Konto ist bereits eingerichtet.",
+      "reauth_successful": "API-Token aktualisiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Abruf-Einstellungen",
+        "data": {
+          "scan_interval": "Aktualisierungsintervall (Sekunden, 60–3600)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "backup_count": {
+        "name": "Backups"
+      },
+      "size": {
+        "name": "Gespeicherte Daten"
+      },
+      "complete_count": {
+        "name": "Erfolgreiche Backups"
+      },
+      "warn_count": {
+        "name": "Backups mit Warnungen"
+      },
+      "failed_count": {
+        "name": "Fehlgeschlagene Backups"
+      },
+      "cancelled_count": {
+        "name": "Abgebrochene Backups"
+      },
+      "incomplete_count": {
+        "name": "Unvollständige Backups"
+      },
+      "never_run_count": {
+        "name": "Noch nie ausgeführte Backups"
+      },
+      "unknown_count": {
+        "name": "Unbekannter Backup-Status"
+      },
+      "overdue_count": {
+        "name": "Gemeldete überfällige Backups"
+      },
+      "connection_count": {
+        "name": "Verbindungen"
+      },
+      "status": {
+        "name": "Backup-Status",
+        "state": {
+          "complete": "Erfolgreich",
+          "warn": "Warnung",
+          "failed": "Fehlgeschlagen",
+          "cancelled": "Abgebrochen",
+          "incomplete": "Unvollständig",
+          "never_run": "Noch nie ausgeführt",
+          "unknown": "Unbekannt"
+        }
+      },
+      "objects": {
+        "name": "Gespeicherte Objekte"
+      },
+      "last_start": {
+        "name": "Letzter Backup-Start"
+      },
+      "last_finish": {
+        "name": "Letztes Backup-Ende"
+      },
+      "last_success": {
+        "name": "Letztes erfolgreiches Backup"
+      },
+      "last_duration": {
+        "name": "Letzte Backup-Dauer"
+      },
+      "meter_updated": {
+        "name": "Speicher zuletzt gemessen"
+      },
+      "overdue_since": {
+        "name": "Überfällig seit"
+      },
+      "connection_type": {
+        "name": "Verbindungstyp"
+      },
+      "last_seen": {
+        "name": "Zuletzt gesehen"
+      },
+      "billable_size": {
+        "name": "Verrechneter Speicher"
+      },
+      "active_backups": {
+        "name": "Verrechnete Backups"
+      },
+      "billing_status": {
+        "name": "Abrechnungsstatus"
+      },
+      "billing_starts": {
+        "name": "Abrechnungsbeginn"
+      },
+      "period_end": {
+        "name": "Abrechnungsperiodenende"
+      },
+      "free_gb": {
+        "name": "Kostenloser Speicher"
+      },
+      "estimate_minor": {
+        "name": "Kostenschätzung (kleinste Währungseinheit)"
+      }
+    },
+    "binary_sensor": {
+      "problem": {
+        "name": "Backup-Problem"
+      },
+      "overdue": {
+        "name": "Backup überfällig"
+      },
+      "paused": {
+        "name": "Zeitplan pausiert"
+      },
+      "worm": {
+        "name": "Schreibschutz (WORM)"
+      },
+      "billing_started": {
+        "name": "Abrechnung begonnen"
+      },
+      "over_quota": {
+        "name": "Speicherfreigrenze überschritten"
+      }
+    }
+  }
+}

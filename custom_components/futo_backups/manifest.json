@@ -1,0 +1,12 @@
+{
+  "domain": "futo_backups",
+  "name": "FUTO Backups",
+  "codeowners": ["@RubeldiRubelda"],
+  "config_flow": true,
+  "documentation": "https://github.com/RubeldiRubelda/FUTObackupHA",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/RubeldiRubelda/FUTObackupHA/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
